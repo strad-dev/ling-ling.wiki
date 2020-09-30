@@ -1,1 +1,0 @@
-Any autoresponse requests, command response requests, or word blacklist suggestions must go through https://forms.gle/LTqhVNdu7CgsrQzf7
