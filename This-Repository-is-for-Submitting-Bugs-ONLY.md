@@ -1,6 +1,6 @@
-Any autoresponse requests, command response requests, or word blacklist suggestions must go through https://forms.gle/LTqhVNdu7CgsrQzf7
+Any other requests must go either through my DMs or in the #suggestions channel in the support server.
 
-To submit your suggestion or bug, head over to Issues and create a new ticket.
+To submit your bug report, head over to Issues and create a new ticket.
 
 **__IF SUBMITTING A BUG REPORT INCLUDE THE FOLLOWING__**
 1. Include what the bug is.  Tell me what is going wrong with the bot.
