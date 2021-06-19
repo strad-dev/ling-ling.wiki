@@ -1,0 +1,1 @@
+This is here purely for people who are curious.  Read `README.md` for information on permissions to use the code.
